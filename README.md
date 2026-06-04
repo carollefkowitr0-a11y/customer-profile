@@ -10,7 +10,7 @@ Author: 主人 + Hermes
 
 This repository contains a reusable skill that guides an agent to:
 
-- collect broad public company information, including official sources, business registries, social / short-video accounts, e-commerce or local-life accounts, and risk sources;
+- collect broad public company information, including but not limited to company websites, national enterprise-credit registries, Tianyancha / Qichacha / Aiqicha, WeChat official accounts, news reports, recruiting platforms, tendering platforms, industry media, social media, complaint platforms, litigation / enforcement disclosure channels, IP / filing records, e-commerce or local-life accounts, and other risk sources;
 - map parent companies, subsidiaries, branches, invested / controlled companies, affiliates, brands, trademark owners, and app / ICP / domain registration entities;
 - cross-check related-entity clusters across multiple source categories when possible, and label each relationship with relationship type, source, confidence, timeline, and risk-transfer boundary;
 - distinguish confirmed facts, public clues, hypotheses, and interview questions;

@@ -4,6 +4,27 @@
 
 This file documents source categories used by the `customer-profile` skill. It does not claim that every source is available for every company. The skill should use the best public sources available for the target company and mark unavailable information clearly.
 
+## Minimum Public-source Matrix
+
+When relevant to the target company, check and record these source categories:
+
+1. Company website and official brand / product pages.
+2. National Enterprise Credit Information Publicity System and other official registry / regulator records.
+3. Tianyancha / Qichacha / Aiqicha and similar business-information aggregators.
+4. WeChat official account, WeChat Channels, mini programs, and account certification subjects.
+5. News reports, press coverage, founder interviews, financing reports, and public incident reports.
+6. Recruiting platforms and company recruiting pages.
+7. Tendering / bidding platforms, procurement announcements, and winning-bid records.
+8. Industry media, associations, policy documents, exhibitions, conference pages, and rankings.
+9. Social media and content platforms: Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn, X/Twitter, YouTube, Zhihu, podcasts, and video accounts.
+10. Complaint, reputation, review, app-review, e-commerce-review, local-life-review, and employee-review platforms.
+11. Litigation, enforcement, court announcement, bankruptcy / liquidation, administrative penalty, and regulator disclosure channels.
+12. Intellectual property and filing records: trademarks, patents, software copyrights, ICP/domain, app filings, and relevant algorithm / data-product filings.
+13. E-commerce, local-life, app-store, mini-program-store, and SaaS marketplace pages.
+14. Group / related-entity structure records: shareholders, invested companies, branches, subsidiaries, controlled entities, actual controllers, brand owners, and historical changes.
+
+The absence of a source is also useful: mark important categories as `not found`, `not applicable`, or `pending interview` rather than silently skipping them.
+
 ## Source Categories
 
 ### Official company sources
@@ -66,17 +87,42 @@ Supports: market context, industry pressure, partnerships, public events.
 
 Limitations: secondary sources require cross-checking.
 
-### Risk and negative-information sources
+### Tendering and procurement sources
+
+- Government procurement platforms
+- Public tendering / bidding platforms
+- Winning-bid announcements
+- Supplier registration or project-participation records
+
+Supports: public-sector or enterprise project experience, customer types, delivery capability, and revenue / project clues.
+
+Limitations: bid participation does not prove actual revenue unless the winning result and contract amount are confirmed.
+
+### Complaint and reputation sources
+
+- Complaint platforms
+- Consumer review sites
+- App-store reviews
+- E-commerce and local-life reviews
+- Hiring-platform employee reviews
+
+Supports: customer satisfaction signals, product / service issues, employee sentiment, and risk hypotheses.
+
+Limitations: complaints and reviews are signals, not adjudicated facts; quote carefully and avoid defamatory conclusions.
+
+### Litigation, enforcement, and regulator disclosure sources
 
 - Public court records
 - Enforcement records
+- Court announcements
+- Bankruptcy / liquidation announcements
 - Administrative penalty notices
-- Complaint platforms
+- Regulator disclosures
 - Public negative media reports
 
 Supports: cooperation risk, litigation / enforcement / compliance issues.
 
-Limitations: negative information must be carefully worded and source-grounded.
+Limitations: negative information must be carefully worded, source-grounded, dated, and tied to the correct legal entity.
 
 ## Cross-validation Policy
 

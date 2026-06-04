@@ -85,22 +85,29 @@ Use public information and user-provided materials. Prefer high-confidence sourc
 
 ### Source Priority
 
-1. Official company website, product pages, help center, case studies, press releases.
-2. Official public records: national enterprise credit system, stock exchange filings, annual reports, prospectuses, government procurement records.
-3. Business information platforms: Tianyancha, Qichacha, Aiqicha, Crunchbase, PitchBook-like sources when applicable.
-4. Official and semi-official social channels: WeChat official account, video accounts, Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn, X/Twitter, YouTube, official blogs, and verified store / brand accounts.
-5. E-commerce and local-life platforms when relevant: Douyin shop, Tmall, JD, Pinduoduo, Meituan, Dianping, Xiaohongshu store notes, app stores, mini-program stores.
-6. Recruiting platforms: job posts, team growth signals, technical stack, role demand.
-7. News reports, industry media, association reports, policy documents.
-8. Tendering / bidding platforms, patent / trademark / software copyright databases.
-9. Group / affiliate structure sources: shareholder records, invested companies, branches, subsidiaries, controlled entities, actual controller relationships, brand ownership, trademark holders, app / ICP / domain registrants.
-10. Complaint platforms, litigation / enforcement records, public court information.
+Use a broad public-source matrix. Do not over-focus on Tianyancha / Qichacha. For each target company, check the relevant source categories below and mark unavailable categories explicitly when they matter.
+
+1. **公司官网 / 官方阵地:** official company website, brand website, product pages, help center, case studies, press releases, official blogs, official app / mini-program / store pages.
+2. **国家企业信用信息公示系统 / 官方登记:** national enterprise credit information publicity system, local market-regulator records, business registration, annual reports, business status, registered capital, legal representative, shareholders, branches, administrative penalties, abnormal operation.
+3. **企业信息平台:** Tianyancha, Qichacha, Aiqicha, Qixinbao, business registry mirrors, Crunchbase / PitchBook-like sources when applicable. Use them as aggregation and clue sources, not as the only truth.
+4. **微信公众号 / 微信生态:** WeChat official account, WeChat Channels, mini programs, article history, account certification subject, service account / subscription account, public contact information.
+5. **新闻报道:** company press coverage, local news, national media, business media, founder interviews, financing reports, public incident reports.
+6. **招聘平台:** Boss Zhipin, Liepin, 51job, Zhaopin, Lagou, LinkedIn jobs, company recruiting pages, campus recruiting, job descriptions and technology / operation stack clues.
+7. **招投标平台:** China Government Procurement, public tendering platforms, local bidding systems, procurement announcements, winning bids, supplier records, government / enterprise project participation.
+8. **行业媒体 / 行业组织:** industry media, association websites, policy documents, white papers, rankings, exhibition pages, conference speeches, trade-show exhibitor directories.
+9. **社交媒体 / 内容平台:** Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn, X/Twitter, YouTube, Zhihu, video accounts, podcasts, creator / brand accounts. Verify account ownership and distinguish official, distributor, employee, fan, and impersonation accounts.
+10. **电商 / 本地生活 / 应用平台:** Douyin shop, Tmall, JD, Pinduoduo, Meituan, Dianping, Xiaohongshu stores, app stores, mini-program stores, SaaS marketplaces, review pages.
+11. **投诉平台 / 口碑平台:** Black Cat Complaint, 12315-related public information, consumer review sites, app reviews, local-life reviews, e-commerce reviews, hiring-platform employee reviews. Treat complaints as signals requiring cautious wording and source notes.
+12. **法律诉讼 / 执行信息公开渠道:** China Judgments Online where accessible, China Enforcement Information Disclosure, court announcements, bankruptcy / liquidation announcements, administrative enforcement, penalty databases, local regulator notices.
+13. **知识产权 / 备案 / 资产主体:** trademark, patent, software copyright, ICP/domain, app filing, website filing, data product / algorithm filing where applicable.
+14. **集团 / 关联结构来源:** shareholder records, invested companies, subsidiaries, branches, controlled entities, actual-controller links, historical changes, brand ownership, trademark holders, app / ICP / domain registrants.
 
 ### Research Checklist
 
 Collect only what can be found or reasonably inferred from sources:
 
-- Company basic information and business registration.
+- Company basic information and business registration from official registry and business information platforms.
+- Public-source coverage status: record whether official website, national registry, Tianyancha / Qichacha / Aiqicha, WeChat official account, news reports, recruiting platforms, tendering platforms, industry media, social media, complaint platforms, and litigation / enforcement channels were checked, found, not found, or pending.
 - Group structure and related entities: parent company, subsidiaries, branches, invested companies, controlled companies, affiliates, brands, trademark owners, app / website / ICP holders, and actual-controller links.
 - Main business, products / services, commercial model, target customers, revenue logic.
 - Product / service matrix and whether any product is digital, software, data, automation, or AI-related.

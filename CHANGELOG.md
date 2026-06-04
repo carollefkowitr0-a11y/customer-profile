@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Expanded the required public-source matrix to explicitly include company websites, national enterprise-credit registries, Tianyancha / Qichacha / Aiqicha, WeChat official accounts, news, recruiting platforms, tendering platforms, industry media, social media, complaint platforms, and litigation / enforcement disclosure channels.
+- Added rules to record source categories that are not found or pending rather than silently skipping them.
+
 ## v1.0.1
 
 - Updated skill author to `主人 + Hermes`.
