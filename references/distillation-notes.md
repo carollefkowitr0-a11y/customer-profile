@@ -12,6 +12,8 @@ The goal was to merge two user-provided materials into one reusable skill:
 - The original 13 HTML modules remain the final page structure.
 - The research template is used as an information collection and analysis checklist.
 - Missing information is marked as unknown rather than invented.
+- The information-source scope was expanded to include social / short-video accounts, e-commerce and local-life platforms, app / mini-program presence, and official/semi-official public channels.
+- The company-structure scope was expanded to include parent companies, subsidiaries, branches, invested / controlled companies, affiliates, brands, trademark owners, domain / ICP / app registration entities, and actual-controller links.
 - Facts, public clues, hypotheses, and interview-confirmation items are separated.
 - AI / digital opportunities must connect to business processes, pain points, organization, digital maturity, or customer-facing workflows.
 - Risk, interview questions, industry context, and sales strategy are important, but should be integrated into existing modules instead of becoming extra top-level modules.

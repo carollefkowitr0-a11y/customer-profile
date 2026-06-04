@@ -8,7 +8,8 @@ Languages: [English](README.md) | [简体中文](README.zh-CN.md)
 
 This repository contains a reusable skill that guides an agent to:
 
-- collect public company information;
+- collect broad public company information, including official sources, business registries, social / short-video accounts, e-commerce or local-life accounts, and risk sources;
+- map parent companies, subsidiaries, branches, invested / controlled companies, affiliates, brands, trademark owners, and app / ICP / domain registration entities;
 - distinguish confirmed facts, public clues, hypotheses, and interview questions;
 - analyze business model, organization, digital maturity, AI opportunity, and cooperation risks;
 - generate a polished single-file HTML profile using 13 stable visual modules.

@@ -88,25 +88,29 @@ Use public information and user-provided materials. Prefer high-confidence sourc
 1. Official company website, product pages, help center, case studies, press releases.
 2. Official public records: national enterprise credit system, stock exchange filings, annual reports, prospectuses, government procurement records.
 3. Business information platforms: Tianyancha, Qichacha, Aiqicha, Crunchbase, PitchBook-like sources when applicable.
-4. Official social channels: WeChat official account, video channels, LinkedIn, X/Twitter, Weibo, Bilibili, official blogs.
-5. Recruiting platforms: job posts, team growth signals, technical stack, role demand.
-6. News reports, industry media, association reports, policy documents.
-7. Tendering / bidding platforms, patent / trademark / software copyright databases.
-8. Complaint platforms, litigation / enforcement records, public court information.
+4. Official and semi-official social channels: WeChat official account, video accounts, Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn, X/Twitter, YouTube, official blogs, and verified store / brand accounts.
+5. E-commerce and local-life platforms when relevant: Douyin shop, Tmall, JD, Pinduoduo, Meituan, Dianping, Xiaohongshu store notes, app stores, mini-program stores.
+6. Recruiting platforms: job posts, team growth signals, technical stack, role demand.
+7. News reports, industry media, association reports, policy documents.
+8. Tendering / bidding platforms, patent / trademark / software copyright databases.
+9. Group / affiliate structure sources: shareholder records, invested companies, branches, subsidiaries, controlled entities, actual controller relationships, brand ownership, trademark holders, app / ICP / domain registrants.
+10. Complaint platforms, litigation / enforcement records, public court information.
 
 ### Research Checklist
 
 Collect only what can be found or reasonably inferred from sources:
 
 - Company basic information and business registration.
+- Group structure and related entities: parent company, subsidiaries, branches, invested companies, controlled companies, affiliates, brands, trademark owners, app / website / ICP holders, and actual-controller links.
 - Main business, products / services, commercial model, target customers, revenue logic.
 - Product / service matrix and whether any product is digital, software, data, automation, or AI-related.
+- Online presence: official website, WeChat official account, WeChat Channels, Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn, X/Twitter, YouTube, app stores, mini programs, e-commerce stores, and local-life accounts.
 - Customer types, cases, partners, and credibility of each case.
 - Industry background, market pressure, competitors, substitutes, and likely market position.
 - Founder / management / organization / hiring signals / delivery and self-development capability.
 - Digital foundation: website, app, mini program, CRM, ERP, OA, BI, customer service system, knowledge base, automation, AI usage.
-- AI / digital opportunity scenarios: customer service, sales assistant, knowledge base, document assistant, meeting/project management, BI, process automation, system integration.
-- Risks: lawsuits, enforcement, abnormal operation, administrative penalties, equity freeze, tax risk, complaints, negative public opinion, hiring-platform complaints.
+- AI / digital opportunity scenarios: customer service, sales assistant, knowledge base, document assistant, meeting/project management, BI, process automation, system integration, social-media operation automation, content / live-commerce operation, and multi-platform data consolidation.
+- Risks: lawsuits, enforcement, abnormal operation, administrative penalties, equity freeze, tax risk, complaints, negative public opinion, hiring-platform complaints, account impersonation / unofficial account confusion.
 - Interview questions and first-call strategy.
 
 ## Evidence and Uncertainty Rules
@@ -213,8 +217,14 @@ Required fields:
 - 品牌名 / 简称
 - 股东结构
 - 实际控制人
+- 母公司 / 上级主体
 - 分支机构 / 子公司
+- 参股 / 控股 / 关联公司
+- 旗下品牌 / 商标主体
+- ICP / 域名 / App 备案主体
 - 公众号 / 小程序 / App
+- 抖音 / TikTok / 快手 / 小红书 / 微博 / B站 / 视频号等公开账号
+- 电商 / 本地生活 / 应用商店账号
 
 Unavailable fields must be marked `待调研`, `未公开`, or `待访谈确认`.
 
@@ -247,6 +257,9 @@ Card-based sections:
 - Founder layer.
 - Management layer.
 - Shareholders / actual controller.
+- Parent company / group layer.
+- Subsidiaries, branches, invested companies, controlled companies, and other affiliated entities.
+- Brands, trademark-owning entities, domain / ICP / app registration entities.
 - Business units / regional branches.
 - Technology / digital team signals.
 
@@ -290,7 +303,7 @@ Six submodules:
 2. 业务系统: CRM, ERP, inventory, finance, customer service, OA.
 3. AI 智能化: AI assistant, chatbot, RPA, algorithm roles, LLM use.
 4. 战略合作: digital vendors, cloud providers, ecosystem partners.
-5. 品牌数字化: official accounts, content operation, e-commerce, online marketing.
+5. 品牌数字化: official website, WeChat official account, WeChat Channels, Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn/X/YouTube, content operation, live commerce, e-commerce, local-life channels, app stores, and online marketing.
 6. 数据 BI: dashboards, metrics, data warehouse, analytics jobs.
 
 Status labels:
@@ -461,6 +474,10 @@ Do not add separate top-level modules for industry, risk, interview questions, o
 
 - Search official sources first.
 - Collect business registration and basic facts.
+- Check group structure and related entities: parent company, subsidiaries, branches, invested / controlled companies, affiliates, brands, trademark owners, domain / ICP / app registration entities.
+- Check full public online presence: official website, WeChat official account, WeChat Channels, Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn, X/Twitter, YouTube, app stores, mini programs, e-commerce stores, and local-life accounts.
+- Distinguish official / verified accounts from fan accounts, distributor accounts, employee accounts, and impersonation accounts.
+- Record platform-level results explicitly: `已确认官方账号`, `疑似账号`, `未发现公开账号`, or `待访谈确认`; do not omit a relevant platform just because no account was found.
 - Collect product / service / customer / hiring / risk / digital clues.
 - Save source title, URL, platform, access date, and what the source supports.
 
@@ -511,6 +528,8 @@ Before delivery:
 
 - [ ] The target company is disambiguated or uncertainty is disclosed.
 - [ ] Key facts have sources.
+- [ ] Public online presence has been checked across official website, WeChat, Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, LinkedIn/X/YouTube, app stores, mini programs, e-commerce, and local-life platforms when relevant.
+- [ ] Parent company, subsidiaries, branches, invested / controlled companies, affiliates, brands, trademark owners, and ICP / app registration entities have been checked or marked unavailable.
 - [ ] Missing fields are marked `待调研`, `未公开`, or `待访谈确认`.
 - [ ] Facts, public clues, hypotheses, and interview questions are separated.
 - [ ] Negative information is source-grounded and carefully worded.
@@ -537,13 +556,16 @@ Before delivery:
 1. **Filling every field by invention.** Missing information must be marked unknown.
 2. **Confusing the research checklist with the page structure.** The checklist feeds the 13 modules; it does not replace them.
 3. **Mixing same-name companies.** Always disambiguate before drafting.
-4. **Using weak sources for strong claims.** Prefer official and primary sources for critical facts.
-5. **Overstating AI opportunities.** AI opportunities must connect to business process, pain point, organization, or digital maturity evidence.
-6. **Inventing decision makers.** If names are not public, use role-level hypotheses and mark them as pending interview.
-7. **Forcing financial numbers.** For private companies, use public proxy indicators and label them as proxies.
-8. **Ignoring risk.** Even a sales-prep profile should surface cooperation risks and verification questions.
-9. **External dependencies in HTML.** The export should work offline.
-10. **Beautiful but not actionable.** The profile must produce interview questions and first-call strategy.
+4. **Missing related companies or brand entities.** Check parent company, subsidiaries, branches, invested / controlled companies, affiliates, trademarks, ICP records, app owners, and brand operators.
+5. **Ignoring social / short-video accounts.** For consumer, local-life, education, retail, media, and brand-driven companies, check Douyin/TikTok, Kuaishou, Xiaohongshu, Weibo, Bilibili, WeChat Channels, e-commerce stores, and local-life platforms.
+6. **Treating unofficial accounts as official.** Mark account credibility and verification status; do not assume a platform account belongs to the company without evidence.
+7. **Using weak sources for strong claims.** Prefer official and primary sources for critical facts.
+8. **Overstating AI opportunities.** AI opportunities must connect to business process, pain point, organization, or digital maturity evidence.
+9. **Inventing decision makers.** If names are not public, use role-level hypotheses and mark them as pending interview.
+10. **Forcing financial numbers.** For private companies, use public proxy indicators and label them as proxies.
+11. **Ignoring risk.** Even a sales-prep profile should surface cooperation risks and verification questions.
+12. **External dependencies in HTML.** The export should work offline.
+13. **Beautiful but not actionable.** The profile must produce interview questions and first-call strategy.
 
 ## Verification Checklist
 

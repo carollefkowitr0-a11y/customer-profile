@@ -13,6 +13,7 @@ This file documents source categories used by the `customer-profile` skill. It d
 - Case studies
 - Press releases
 - Official social accounts
+- Official app / mini-program / store pages
 
 Supports: positioning, products, customers, official claims, digital channels.
 
@@ -23,10 +24,26 @@ Limitations: marketing material may omit risks and may overstate capabilities.
 - National enterprise credit systems
 - Tianyancha / Qichacha / Aiqicha-like platforms
 - Stock exchange filings and annual reports when applicable
+- Shareholder, investment, branch, subsidiary, affiliate, actual-controller, trademark, patent, software copyright, ICP, domain, and app registration records
 
-Supports: legal entity, registration, capital, status, representatives, shareholders, branches, risks.
+Supports: legal entity, registration, capital, status, representatives, shareholders, branches, parent / subsidiary / affiliate structure, brand ownership, IP ownership, app / website ownership, and risks.
 
 Limitations: third-party business platforms may lag official records.
+
+### Social, short-video, e-commerce, and local-life platforms
+
+- WeChat official account and WeChat Channels
+- Douyin / TikTok
+- Kuaishou
+- Xiaohongshu
+- Weibo
+- Bilibili
+- LinkedIn, X/Twitter, YouTube where relevant
+- Tmall, JD, Pinduoduo, Douyin shop, Meituan, Dianping, app stores, mini-program stores
+
+Supports: brand activity, content operation, live-commerce / e-commerce presence, customer engagement, product categories, store operation, local-life presence, public complaints, and digital operation maturity.
+
+Limitations: verify account ownership and distinguish official accounts from distributors, fans, employees, or impersonators.
 
 ### Hiring and organization signals
 
