@@ -1,0 +1,33 @@
+# Sample Customer Profile Structure
+
+This is a fictional structure only. It does not describe a real company.
+
+## Context
+
+- Company: Example Cloud Service Co., Ltd.
+- Industry: B2B SaaS
+- Purpose: pre-interview AI consulting preparation
+
+## Known Facts
+
+- Founded: 2018, source: fictional company website.
+- Main business: customer support SaaS, source: fictional product page.
+
+## Public Clues
+
+- Recruiting customer success and data analyst roles may suggest service scaling and data-management needs.
+
+## Hypotheses
+
+- The company may benefit from AI knowledge base and customer-service automation.
+- The sales team may need CRM data hygiene and lead-scoring support.
+
+## Pending Interview Questions
+
+- Which customer support workflows are most repetitive today?
+- Which systems currently store customer conversations and product knowledge?
+- Is the first priority reducing response time, improving answer quality, or lowering service cost?
+
+## HTML Modules
+
+A real output should use the 13 modules defined in `SKILL.md`.

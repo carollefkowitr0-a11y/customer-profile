@@ -1,0 +1,26 @@
+name: Validate Skill Repository
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pyyaml
+      - name: Validate SKILL.md
+        run: python3 scripts/validate_skill.py
+      - name: Validate Markdown links
+        run: python3 scripts/validate_markdown_links.py
+      - name: Check git whitespace
+        run: git diff --check

@@ -1,0 +1,35 @@
+# Distillation Notes
+
+## Goal
+
+The goal was to merge two user-provided materials into one reusable skill:
+
+1. A visual customer profile export skill with 13 HTML modules and a calibrated style system.
+2. A public company background research template for pre-interview sales / digital consulting preparation.
+
+## Distilled Principles
+
+- The original 13 HTML modules remain the final page structure.
+- The research template is used as an information collection and analysis checklist.
+- Missing information is marked as unknown rather than invented.
+- Facts, public clues, hypotheses, and interview-confirmation items are separated.
+- AI / digital opportunities must connect to business processes, pain points, organization, digital maturity, or customer-facing workflows.
+- Risk, interview questions, industry context, and sales strategy are important, but should be integrated into existing modules instead of becoming extra top-level modules.
+
+## Mapping from Template to Skill Behavior
+
+- Basic company information strengthens Hero, KPI, and Basic Information.
+- Business model and product matrix strengthen Business Lines and Finance / Operations.
+- Organization and hiring strengthen Organization Structure and Decision Chain.
+- Digital / AI foundation strengthens Digital and AI Current State, Collaboration Platform, and Self-developed Digital / AI Products.
+- AI opportunity and risk analysis strengthen Pain Points and Follow-up Recommendations.
+- Interview questions become validation questions inside Follow-up Recommendations and Decision Chain.
+- Source requirements become Source Notes and Disclaimer.
+
+## Excluded Material
+
+The final skill does not force every table from the research template into the HTML. It also does not require a separate module for industry market, risk, interview questions, or sales advice unless the user asks for a long-form Markdown report instead of an HTML customer profile.
+
+## Known Limitations
+
+The skill depends on accessible public information. Private companies, small businesses, newly established companies, or companies with limited web presence may produce many `未公开` or `待访谈确认` fields.
