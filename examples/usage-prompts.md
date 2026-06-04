@@ -24,6 +24,18 @@ Output: a self-contained HTML customer profile.
 Focus: digital maturity, AI opportunities, business process pain points, cooperation risks, interview questions, and first-call strategy.
 ```
 
+## Chinese: related-entity cluster analysis
+
+```text
+请使用 customer-profile skill 调研目标公司，并重点做关联企业集群分析。
+要求：
+- 对母公司、子公司、分支机构、参股 / 控股公司、关联公司、品牌、商标主体、ICP / 域名 / App 主体进行排查；
+- 关键关系尽量结合工商登记、官网、商标 / 备案 / App 记录、平台账号、公告年报等多个来源交叉验证；
+- 对每个关系标注关系类型、来源、置信度、时间线和风险传导边界；
+- 无法确认的关系不要写成事实，标注为公开线索、推测或待访谈确认；
+- 最终生成自包含 HTML 客户档案。
+```
+
 ## Chinese: update with provided materials
 
 ```text

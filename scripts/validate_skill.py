@@ -19,6 +19,7 @@ required_sections = [
     "## Output",
     "## Research Scope",
     "## Evidence and Uncertainty Rules",
+    "## 关联企业集群规则",
     "## Core 13 HTML Modules",
     "## Mapping: Research Template to HTML Modules",
     "## Workflow",
@@ -69,11 +70,22 @@ else:
             for key in ["version", "author", "license"]:
                 if not data.get(key):
                     errors.append(f"Frontmatter missing {key}")
+            if data.get("author") != "主人 + Hermes":
+                errors.append("Frontmatter author must be 主人 + Hermes")
         if not body.strip():
             errors.append("SKILL.md body is empty")
         for section in required_sections:
             if section not in text:
                 errors.append(f"Missing required section: {section}")
+        quality_term_groups = [
+            ["主人 + Hermes"],
+            ["多源交叉验证", "cross-validation", "Cross-validation"],
+            ["关联企业集群", "related-entity cluster", "Related-entity cluster"],
+            ["置信度", "confidence", "Confidence"],
+        ]
+        for group in quality_term_groups:
+            if not any(term in text for term in group):
+                errors.append(f"Missing required quality concept: {' / '.join(group)}")
 
 for file in required_files:
     if not (ROOT / file).exists():

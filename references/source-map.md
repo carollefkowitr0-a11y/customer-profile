@@ -78,6 +78,38 @@ Supports: cooperation risk, litigation / enforcement / compliance issues.
 
 Limitations: negative information must be carefully worded and source-grounded.
 
+## Cross-validation Policy
+
+High-impact claims should be cross-validated when possible. This is especially important for related-entity clusters because third-party business-information platforms may contain lagged, inferred, or incomplete relationships.
+
+### Claims requiring stronger validation
+
+- Legal entity identity.
+- Shareholder and actual-controller relationships.
+- Parent / subsidiary / branch / invested / controlled entity relationships.
+- Brand, trademark, patent, software copyright, ICP, domain, app, and platform-account ownership.
+- Litigation, enforcement, administrative penalty, complaint, and abnormal-operation records.
+- Customer cases, partnerships, financing, and revenue-related claims.
+
+### Recommended validation pattern
+
+- Use official registry / filings as the strongest baseline where available.
+- Compare with at least one other independent source category when possible.
+- Use official company or brand sources to confirm operational links.
+- Use trademark / ICP / app / domain records to confirm asset ownership.
+- Use platform verification, account descriptions, and linked websites to confirm official social, short-video, e-commerce, or local-life accounts.
+- Use dates to resolve conflicts.
+- Downgrade unsupported or single-source weak claims.
+
+### Related-entity cluster confidence
+
+- High confidence: official registry / filing / annual report / prospectus / authoritative ownership record.
+- Medium confidence: multiple consistent public clues from independent categories.
+- Low confidence: one weak clue only, such as similar name, same address, same phone number, or platform-suggested relation.
+- Pending interview: plausible relationship not publicly confirmable.
+
+Related-entity clusters are source-backed relationship graphs, not flat confirmed lists. Each relationship should include relationship type, evidence, confidence, time window, and risk-transfer boundary.
+
 ## Claims Not Made
 
 The skill must not claim to verify private revenue, private systems, internal decision makers, exact budgets, undocumented AI usage, or confidential customer data unless the user provides authorized evidence.

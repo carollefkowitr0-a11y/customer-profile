@@ -4,12 +4,15 @@ Languages: [English](README.md) | [简体中文](README.zh-CN.md)
 
 `customer-profile` is a Hermes / Agent skill for researching a named company from public information and producing a self-contained HTML customer profile for sales, AI consulting, digital transformation consulting, and account planning.
 
+Author: 主人 + Hermes
+
 ## What this is
 
 This repository contains a reusable skill that guides an agent to:
 
 - collect broad public company information, including official sources, business registries, social / short-video accounts, e-commerce or local-life accounts, and risk sources;
 - map parent companies, subsidiaries, branches, invested / controlled companies, affiliates, brands, trademark owners, and app / ICP / domain registration entities;
+- cross-check related-entity clusters across multiple source categories when possible, and label each relationship with relationship type, source, confidence, timeline, and risk-transfer boundary;
 - distinguish confirmed facts, public clues, hypotheses, and interview questions;
 - analyze business model, organization, digital maturity, AI opportunity, and cooperation risks;
 - generate a polished single-file HTML profile using 13 stable visual modules.
@@ -92,6 +95,8 @@ Important claims must be labeled as:
 - not public / to be researched.
 
 Missing information should be marked as unknown, not invented.
+
+For related-entity clusters, ownership / control relationships, actual controllers, brand ownership, trademark holders, ICP / domain / app registrants, platform accounts, and other high-impact facts, the skill should cross-check multiple source categories when possible. Unconfirmed relationships must be downgraded to public clues, hypotheses, or pending interview confirmation.
 
 ## Privacy and safety
 
